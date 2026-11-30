@@ -720,15 +720,11 @@
           <p>在街景畫面中定位行人穿越道（crosswalk）的位置與範圍框，作為後續安全評分的主角。</p>
         </div>
         <div class="mini-card">
-          <h3>2. 紅綠燈偵測</h3>
-          <p>偵測畫面中是否存在交通號誌（traffic light）。<strong>只判斷「有沒有紅綠燈」</strong>，不辨識紅、黃、綠燈號顏色。</p>
-        </div>
-        <div class="mini-card">
-          <h3>3. 標線狀態分析</h3>
+          <h3>2. 標線狀態分析</h3>
           <p>針對信心度最高的斑馬線區域，從原始影像裁切並進行灰階直方圖與亮度分析，檢查是否褪色或過暗過曝。</p>
         </div>
         <div class="mini-card">
-          <h3>4. 風險分級報告</h3>
+          <h3>3. 風險分級報告</h3>
           <p>結合標線清晰度、能見度、完整度與駕駛視角幾何比例，計算 0～7 分風險等級並產出改善建議。</p>
         </div>
       </div>
@@ -962,7 +958,6 @@
       <div class="legend-bar">
         <span>框線圖例：</span>
         <span class="legend-item"><span class="swatch-green"></span> 斑馬線 (#00FF00)</span>
-        <span class="legend-item"><span class="swatch-orange"></span> 紅綠燈 (#FF9800)</span>
         <span>標籤格式：類別名稱 + 信心%</span>
       </div>
 
